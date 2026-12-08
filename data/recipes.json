@@ -30,5 +30,12 @@
     "time": 45,
     "ingredients": ["Rougag", "Chicken", "Tomato"],
     "description": "Traditional Algerian Chakhchoukha"
+  },
+  {
+    "name": "chourba ",
+    "category": "Traditional",
+    "time": 45,
+    "ingredients": ["frik", "Chicken", "Tomato"],
+    "description": "Traditional Algerian Chakhchoukha"
   }
 ]
