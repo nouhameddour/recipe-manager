@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": 1,
+    "name": "Pizza",
+    "category": "Fast Food",
+    "time": 30,
+    "ingredients": ["Flour", "Cheese", "Tomato"],
+    "description": "Homemade cheese pizza"
+  },
+  {
+    "id": 2,
+    "name": "Couscous",
+    "category": "Traditional",
+    "time": 60,
+    "ingredients": ["Semolina", "Carrot", "Chicken"],
+    "description": "Traditional Algerian couscous"
+  },
+  {
+    "id": 3,
+    "name": "Pancakes",
+    "category": "Dessert",
+    "time": 20,
+    "ingredients": ["Flour", "Milk", "Eggs"],
+    "description": "Soft and delicious pancakes"
+  }
+]

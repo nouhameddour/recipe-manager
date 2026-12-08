@@ -1,0 +1,93 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Recipe Manager</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background: #f5f5f5;
+                margin: 0;
+                padding: 30px;
+            }
+            header {
+                text-align: center;
+                background: #e67e22;
+                color: white;
+                padding: 25px;
+                border-radius: 12px;
+            }
+            .categories {
+                text-align: center;
+                margin: 25px;
+            }
+            .categories span {
+                background: white;
+                padding: 10px 15px;
+                margin: 5px;
+                border-radius: 20px;
+                display: inline-block;
+            }
+            .recipes {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+                gap: 20px;
+            }
+            .recipe {
+                background: white;
+                padding: 20px;
+                border-radius: 12px;
+                box-shadow: 0 2px 8px #ddd;
+            }
+            .recipe h2 {
+                color: #d35400;
+            }
+            .time {
+                color: #666;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Recipe Manager</h1>
+            <p>Discover and explore delicious recipes!</p>
+        </header>
+
+        <div class="categories">
+            <h2>Categories</h2>
+    <span>Fast Food</span><span>Traditional</span><span>Dessert</span><span>Healthy</span>
+        </div>
+        <h2>Our Recipes</h2>
+        <div class="recipes">
+    
+            <div class="recipe">
+                <h2>Pizza</h2>
+                <p>Homemade cheese pizza</p>
+                <p><strong>Category:</strong> Fast Food</p>
+                <p class="time">Preparation: 30 minutes</p>
+                <p><strong>Ingredients:</strong> Flour, Cheese, Tomato</p>
+            </div>
+        
+            <div class="recipe">
+                <h2>Couscous</h2>
+                <p>Traditional Algerian couscous</p>
+                <p><strong>Category:</strong> Traditional</p>
+                <p class="time">Preparation: 60 minutes</p>
+                <p><strong>Ingredients:</strong> Semolina, Carrot, Chicken</p>
+            </div>
+        
+            <div class="recipe">
+                <h2>Pancakes</h2>
+                <p>Soft and delicious pancakes</p>
+                <p><strong>Category:</strong> Dessert</p>
+                <p class="time">Preparation: 20 minutes</p>
+                <p><strong>Ingredients:</strong> Flour, Milk, Eggs</p>
+            </div>
+        
+        </div>
+    </body>
+    </html>
+    

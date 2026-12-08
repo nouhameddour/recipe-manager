@@ -1,0 +1,41 @@
+
+stages:
+  - build
+  - staging
+  - production
+
+build_site:
+  stage: build
+  tags:
+    - windows
+  script:
+    - python app.py --build
+  artifacts:
+    paths:
+      - public/
+    expire_in: 1 week
+
+deploy_staging:
+  stage: staging
+  tags:
+    - windows
+  script:
+    - echo "Deploying Recipe Manager to STAGING"
+    - echo "Staging version is ready!"
+  environment:
+    name: staging
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+
+deploy_production:
+  stage: production
+  tags:
+    - windows
+  script:
+    - echo "Deploying Recipe Manager to PRODUCTION"
+    - echo "Production version is ready!"
+  environment:
+    name: production
+  when: manual
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
