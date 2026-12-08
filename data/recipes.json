@@ -30,5 +30,12 @@
     "time": 45,
     "ingredients": ["Rougag", "Chicken", "Tomato"],
     "description": "Traditional Algerian Chakhchoukha"
+  },
+  {
+    "name": "rechta",
+    "category": "Traditional",
+    "time": 45,
+    "ingredients": ["noudels", "Chicken", "Tomato"],
+    "description": "Traditional Algerian Chakhchoukha"
   }
 ]
