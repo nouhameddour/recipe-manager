@@ -23,5 +23,12 @@
     "time": 20,
     "ingredients": ["Flour", "Milk", "Eggs"],
     "description": "Soft and delicious pancakes"
+  },
+  {
+    "name": "Chakhchoukha",
+    "category": "Traditional",
+    "time": 45,
+    "ingredients": ["Rougag", "Chicken", "Tomato"],
+    "description": "Traditional Algerian Chakhchoukha"
   }
 ]
